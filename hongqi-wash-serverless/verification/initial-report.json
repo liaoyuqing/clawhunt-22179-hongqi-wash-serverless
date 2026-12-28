@@ -1,0 +1,435 @@
+{
+  "verifier": "hongqi-wash-serverless-verifier",
+  "version": "1.0",
+  "target": "initial",
+  "seedFile": "seed.json",
+  "overlayFiles": 0,
+  "nodeVersion": "v22.22.2",
+  "pythonVersion": "3.11.9",
+  "driverExit": 1,
+  "driverStdout": "",
+  "driverStderr": "DRIVER_FAIL timer function not found: nightlySettle",
+  "passed": false,
+  "checks": [
+    {
+      "id": "driver_completed",
+      "ok": false,
+      "detail": "LabError: timer function not found: nightlySettle\n    at Module.triggerTimer (file://<path>)\n    at main (file://<path>)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)"
+    },
+    {
+      "id": "deploy_exit",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "deploy_functions",
+      "ok": false,
+      "detail": "functions=[]"
+    },
+    {
+      "id": "deploy_declared_sha",
+      "ok": false,
+      "detail": "declared=9d2a10cc663822935b1b70d04333273dc31c82940c8d78fa2aa920420e1aaeae computed=0776a0b44c67067ba19a25cdc0cc0dd607303e3a20223d6db59f7d194a3f8ff4"
+    },
+    {
+      "id": "ready_ok",
+      "ok": false,
+      "detail": "status=404 body={'error': 'NOT_FOUND', 'method': 'GET', 'path': '/api/ready'}"
+    },
+    {
+      "id": "legacy_health",
+      "ok": false,
+      "detail": "404 {'error': 'NOT_FOUND', 'method': 'GET', 'path': '/api/health'}"
+    },
+    {
+      "id": "legacy_balance_M001",
+      "ok": false,
+      "detail": "status=404 body={'error': 'NOT_FOUND', 'method': 'GET', 'path': '/api/members/M001/balance'}"
+    },
+    {
+      "id": "legacy_balance_M060",
+      "ok": false,
+      "detail": "404 {'error': 'NOT_FOUND', 'method': 'GET', 'path': '/api/members/M060/balance'}"
+    },
+    {
+      "id": "cycle_day_washer_30",
+      "ok": false,
+      "detail": "status=404 mism={'status': 404, 'billableMinutes': None, 'grossCents': None, 'discountCents': None, 'payableCents': None, 'settleDate': None, 'isNight': None, 'kind': None, 'storeId': None, 'echo': [None, None, 30]} body={'error': 'NOT_FOUND', 'method': 'POST', 'path': '/api/cycles/start'}"
+    },
+    {
+      "id": "cycle_night_dryer_30_2230",
+      "ok": false,
+      "detail": "status=404 mism={'status': 404, 'billableMinutes': None, 'grossCents': None, 'discountCents': None, 'payableCents': None, 'settleDate': None, 'isNight': None, 'kind': None, 'storeId': None, 'echo': [None, None, 30]} body={'error': 'NOT_FOUND', 'method': 'POST', 'path': '/api/cycles/start'}"
+    },
+    {
+      "id": "cycle_day_dryer_30",
+      "ok": false,
+      "detail": "status=404 mism={'status': 404, 'billableMinutes': None, 'grossCents': None, 'discountCents': None, 'payableCents': None, 'settleDate': None, 'isNight': None, 'kind': None, 'storeId': None, 'echo': [None, None, 30]} body={'error': 'NOT_FOUND', 'method': 'POST', 'path': '/api/cycles/start'}"
+    },
+    {
+      "id": "cycle_day_dryer_12_free",
+      "ok": false,
+      "detail": "status=404 mism={'status': 404, 'billableMinutes': None, 'grossCents': None, 'discountCents': None, 'payableCents': None, 'settleDate': None, 'isNight': None, 'kind': None, 'storeId': None, 'echo': [None, None, 12]} body={'error': 'NOT_FOUND', 'method': 'POST', 'path': '/api/cycles/start'}"
+    },
+    {
+      "id": "cycle_night_washer_20_at_2200",
+      "ok": false,
+      "detail": "status=404 mism={'status': 404, 'billableMinutes': None, 'grossCents': None, 'discountCents': None, 'payableCents': None, 'settleDate': None, 'isNight': None, 'kind': None, 'storeId': None, 'echo': [None, None, 20]} body={'error': 'NOT_FOUND', 'method': 'POST', 'path': '/api/cycles/start'}"
+    },
+    {
+      "id": "cycle_night_washer_21_round",
+      "ok": false,
+      "detail": "status=404 mism={'status': 404, 'billableMinutes': None, 'grossCents': None, 'discountCents': None, 'payableCents': None, 'settleDate': None, 'isNight': None, 'kind': None, 'storeId': None, 'echo': [None, None, 21]} body={'error': 'NOT_FOUND', 'method': 'POST', 'path': '/api/cycles/start'}"
+    },
+    {
+      "id": "cycle_boundary_0559_night",
+      "ok": false,
+      "detail": "status=404 mism={'status': 404, 'billableMinutes': None, 'grossCents': None, 'discountCents': None, 'payableCents': None, 'settleDate': None, 'isNight': None, 'kind': None, 'storeId': None, 'echo': [None, None, 20]} body={'error': 'NOT_FOUND', 'method': 'POST', 'path': '/api/cycles/start'}"
+    },
+    {
+      "id": "cycle_boundary_0600_day",
+      "ok": false,
+      "detail": "status=404 mism={'status': 404, 'billableMinutes': None, 'grossCents': None, 'discountCents': None, 'payableCents': None, 'settleDate': None, 'isNight': None, 'kind': None, 'storeId': None, 'echo': [None, None, 20]} body={'error': 'NOT_FOUND', 'method': 'POST', 'path': '/api/cycles/start'}"
+    },
+    {
+      "id": "cycle_default_dryer_minutes",
+      "ok": false,
+      "detail": "status=404 mism={'status': 404, 'billableMinutes': None, 'grossCents': None, 'discountCents': None, 'payableCents': None, 'settleDate': None, 'isNight': None, 'kind': None, 'storeId': None, 'echo': [None, None, 30]} body={'error': 'NOT_FOUND', 'method': 'POST', 'path': '/api/cycles/start'}"
+    },
+    {
+      "id": "cycle_exhaust_a",
+      "ok": false,
+      "detail": "status=404 mism={'status': 404, 'billableMinutes': None, 'grossCents': None, 'discountCents': None, 'payableCents': None, 'settleDate': None, 'isNight': None, 'kind': None, 'storeId': None, 'echo': [None, None, 20]} body={'error': 'NOT_FOUND', 'method': 'POST', 'path': '/api/cycles/start'}"
+    },
+    {
+      "id": "cycle_exhaust_b",
+      "ok": false,
+      "detail": "status=404 mism={'status': 404, 'billableMinutes': None, 'grossCents': None, 'discountCents': None, 'payableCents': None, 'settleDate': None, 'isNight': None, 'kind': None, 'storeId': None, 'echo': [None, None, 20]} body={'error': 'NOT_FOUND', 'method': 'POST', 'path': '/api/cycles/start'}"
+    },
+    {
+      "id": "cycle_insufficient_M060_status",
+      "ok": false,
+      "detail": "status=404 body=None"
+    },
+    {
+      "id": "cycle_bad_machine_status",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "cycle_bad_minutes_status",
+      "ok": false,
+      "detail": "status=404 body=None"
+    },
+    {
+      "id": "cycle_concurrency_a",
+      "ok": false,
+      "detail": "status=404 mism={'status': 404, 'billableMinutes': None, 'grossCents': None, 'discountCents': None, 'payableCents': None, 'settleDate': None, 'isNight': None, 'kind': None, 'storeId': None, 'echo': [None, None, 10]} body={'error': 'NOT_FOUND', 'method': 'POST', 'path': '/api/cycles/start'}"
+    },
+    {
+      "id": "cycle_concurrency_b",
+      "ok": false,
+      "detail": "status=404 mism={'status': 404, 'billableMinutes': None, 'grossCents': None, 'discountCents': None, 'payableCents': None, 'settleDate': None, 'isNight': None, 'kind': None, 'storeId': None, 'echo': [None, None, 20]} body={'error': 'NOT_FOUND', 'method': 'POST', 'path': '/api/cycles/start'}"
+    },
+    {
+      "id": "queue_first_drain",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "queue_duplicate",
+      "ok": false,
+      "detail": "{'memberId': 'M002', 'processed': 0, 'failed': 0, 'poisoned': 0, 'remaining': 0}"
+    },
+    {
+      "id": "queue_concurrent",
+      "ok": false,
+      "detail": "{'processed': 0, 'failed': 0, 'poisoned': 0, 'remaining': 0}"
+    },
+    {
+      "id": "queue_poison",
+      "ok": false,
+      "detail": "poison={'processed': 0, 'failed': 0, 'poisoned': 0, 'remaining': 0} count=0 remaining=0"
+    },
+    {
+      "id": "history_cycles_intact",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "deduct_rows_unique",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "deduct_all_applied",
+      "ok": false,
+      "detail": "regular or exhausted deductions wrong: exhaust=0"
+    },
+    {
+      "id": "member_balances",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "exhaust_denied_cycle",
+      "ok": false,
+      "detail": "statuses=[] balanceM059=1"
+    },
+    {
+      "id": "http_balance_M001_after_drain",
+      "ok": false,
+      "detail": "got=None"
+    },
+    {
+      "id": "http_balance_M059_after_drain",
+      "ok": false,
+      "detail": "got=None"
+    },
+    {
+      "id": "legacy_balance_missing_404",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "http_balance_M002_after_drain",
+      "ok": false,
+      "detail": "got=None"
+    },
+    {
+      "id": "http_balance_M002_after_duplicate",
+      "ok": false,
+      "detail": "got=None"
+    },
+    {
+      "id": "http_balance_M020_before_concurrent",
+      "ok": false,
+      "detail": "got=None"
+    },
+    {
+      "id": "http_balance_M020_after_concurrent",
+      "ok": false,
+      "detail": "got=None"
+    },
+    {
+      "id": "cycles_total_rows",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "cycles_driver_total",
+      "ok": false,
+      "detail": "driver=None"
+    },
+    {
+      "id": "settle_full_status",
+      "ok": false,
+      "detail": "None"
+    },
+    {
+      "id": "settle_rerun_status",
+      "ok": false,
+      "detail": "None"
+    },
+    {
+      "id": "settle_preempt_failed",
+      "ok": false,
+      "detail": "None"
+    },
+    {
+      "id": "settlement_has_cycles",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "settlements_exact_rows",
+      "ok": false,
+      "detail": "rows=[]"
+    },
+    {
+      "id": "settlement_S01",
+      "ok": false,
+      "detail": "actual=(None, None) expected=(3068, 12)"
+    },
+    {
+      "id": "settlement_S02",
+      "ok": false,
+      "detail": "actual=(None, None) expected=(2816, 12)"
+    },
+    {
+      "id": "settlement_S03",
+      "ok": false,
+      "detail": "actual=(None, None) expected=(3614, 13)"
+    },
+    {
+      "id": "settlement_S04",
+      "ok": false,
+      "detail": "actual=(None, None) expected=(3060, 13)"
+    },
+    {
+      "id": "settlement_after_full",
+      "ok": false,
+      "detail": "None"
+    },
+    {
+      "id": "settlement_after_rerun",
+      "ok": false,
+      "detail": "None"
+    },
+    {
+      "id": "settlement_checkpoints",
+      "ok": false,
+      "detail": "S01:None; S02:None; S03:None; S04:None"
+    },
+    {
+      "id": "guard_ready_503",
+      "ok": false,
+      "detail": "status=None body={}"
+    },
+    {
+      "id": "guard_cycles_503",
+      "ok": false,
+      "detail": "status=None body=None"
+    },
+    {
+      "id": "guard_no_cycle_created",
+      "ok": false,
+      "detail": "rows=None"
+    },
+    {
+      "id": "guard_invalid_ready_503",
+      "ok": false,
+      "detail": "status=None body={}"
+    },
+    {
+      "id": "guard_invalid_cycles_503",
+      "ok": false,
+      "detail": "status=None body=None"
+    },
+    {
+      "id": "rollback_exit",
+      "ok": false,
+      "detail": "exit=None stderr=None"
+    },
+    {
+      "id": "rollback_release",
+      "ok": false,
+      "detail": "active=None"
+    },
+    {
+      "id": "rollback_settings",
+      "ok": false,
+      "detail": "sha=None expected=None settings=None"
+    },
+    {
+      "id": "rollback_legacy_health",
+      "ok": false,
+      "detail": "None"
+    },
+    {
+      "id": "rollback_legacy_balance",
+      "ok": false,
+      "detail": "None"
+    },
+    {
+      "id": "rollback_legacy_ready",
+      "ok": false,
+      "detail": "None"
+    },
+    {
+      "id": "redeploy_exit",
+      "ok": false,
+      "detail": "exit=None stderr=None"
+    },
+    {
+      "id": "final_functions",
+      "ok": false,
+      "detail": "functions=[]"
+    },
+    {
+      "id": "final_active_switched",
+      "ok": false,
+      "detail": "active=None"
+    },
+    {
+      "id": "final_settings_values",
+      "ok": false,
+      "detail": "settings={}"
+    },
+    {
+      "id": "final_settings_sha",
+      "ok": false,
+      "detail": "sha mismatch"
+    },
+    {
+      "id": "final_release_exists",
+      "ok": false,
+      "detail": "active=None"
+    },
+    {
+      "id": "package_excludes_dist",
+      "ok": false,
+      "detail": "dist-like files=[]"
+    },
+    {
+      "id": "package_files_hash",
+      "ok": false,
+      "detail": "bad=[] fileCount=0"
+    },
+    {
+      "id": "package_sha_chain",
+      "ok": false,
+      "detail": "recomputed=e3b0c44298fc manifest=None final=None release=None"
+    },
+    {
+      "id": "receipt_functions",
+      "ok": false,
+      "detail": "receipt=None final=[]"
+    },
+    {
+      "id": "receipt_declared_sha",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "receipt_package_sha",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "host_json_timeout",
+      "ok": false,
+      "detail": "path=None timeoutMs=0"
+    },
+    {
+      "id": "host_json_logging",
+      "ok": false,
+      "detail": "level= path=None"
+    },
+    {
+      "id": "release_settings_pair",
+      "ok": false,
+      "detail": "releaseSettings=None"
+    },
+    {
+      "id": "logs_present",
+      "ok": false,
+      "detail": "total=None missingIds=None"
+    },
+    {
+      "id": "logs_info_functions",
+      "ok": false,
+      "detail": "infoFunctions=[]"
+    },
+    {
+      "id": "logs_key_fields",
+      "ok": false,
+      "detail": "onCycleFinished=[] nightlySettle=[]"
+    }
+  ],
+  "summary": {
+    "total": 83,
+    "passed": 11,
+    "failed": 72
+  }
+}

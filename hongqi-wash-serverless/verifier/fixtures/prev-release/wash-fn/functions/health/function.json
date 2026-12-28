@@ -1,0 +1,14 @@
+{
+  "bindings": [
+    {
+      "type": "httpTrigger",
+      "direction": "in",
+      "name": "req",
+      "route": "health",
+      "methods": [
+        "get"
+      ],
+      "authLevel": "anonymous"
+    }
+  ]
+}

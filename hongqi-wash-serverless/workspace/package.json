@@ -1,0 +1,16 @@
+{
+  "name": "hongqi-wash-serverless",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Mumian Laundry Hongqi billing and nightly settlement serverless troubleshooting sandbox",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "seed": "node scripts/seed.mjs",
+    "deploy": "node scripts/deploy.mjs",
+    "rollback": "node scripts/rollback.mjs",
+    "host": "node scripts/host.mjs"
+  }
+}

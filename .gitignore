@@ -1,0 +1,13 @@
+.lab/
+.build/
+__pycache__/
+*.pyc
+node_modules/
+/REQUIREMENT.md
+/session-id.txt
+/REVIEW.md
+/assets.json
+/draft-result.json
+/draft-output.log
+/lead-clean/
+/lead-clean*/

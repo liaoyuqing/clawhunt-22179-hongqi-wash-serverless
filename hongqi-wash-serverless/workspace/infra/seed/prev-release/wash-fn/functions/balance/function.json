@@ -1,0 +1,14 @@
+{
+  "bindings": [
+    {
+      "type": "httpTrigger",
+      "direction": "in",
+      "name": "req",
+      "route": "members/{memberId}/balance",
+      "methods": [
+        "get"
+      ],
+      "authLevel": "anonymous"
+    }
+  ]
+}

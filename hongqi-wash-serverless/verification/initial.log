@@ -1,0 +1,78 @@
+FAIL driver_completed :: LabError: timer function not found: nightlySettle
+    at Module.triggerTimer (file://<path>)
+    at main (file://<path>)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+FAIL deploy_functions :: functions=[]
+FAIL deploy_declared_sha :: declared=9d2a10cc663822935b1b70d04333273dc31c82940c8d78fa2aa920420e1aaeae computed=0776a0b44c67067ba19a25cdc0cc0dd607303e3a20223d6db59f7d194a3f8ff4
+FAIL ready_ok :: status=404 body={'error': 'NOT_FOUND', 'method': 'GET', 'path': '/api/ready'}
+FAIL legacy_health :: 404 {'error': 'NOT_FOUND', 'method': 'GET', 'path': '/api/health'}
+FAIL legacy_balance_M001 :: status=404 body={'error': 'NOT_FOUND', 'method': 'GET', 'path': '/api/members/M001/balance'}
+FAIL legacy_balance_M060 :: 404 {'error': 'NOT_FOUND', 'method': 'GET', 'path': '/api/members/M060/balance'}
+FAIL cycle_day_washer_30 :: status=404 mism={'status': 404, 'billableMinutes': None, 'grossCents': None, 'discountCents': None, 'payableCents': None, 'settleDate': None, 'isNight': None, 'kind': None, 'storeId': None, 'echo': [None, None, 30]} body={'error': 'NOT_FOUND', 'method': 'POST', 'path': '/api/cycles/start'}
+FAIL cycle_night_dryer_30_2230 :: status=404 mism={'status': 404, 'billableMinutes': None, 'grossCents': None, 'discountCents': None, 'payableCents': None, 'settleDate': None, 'isNight': None, 'kind': None, 'storeId': None, 'echo': [None, None, 30]} body={'error': 'NOT_FOUND', 'method': 'POST', 'path': '/api/cycles/start'}
+FAIL cycle_day_dryer_30 :: status=404 mism={'status': 404, 'billableMinutes': None, 'grossCents': None, 'discountCents': None, 'payableCents': None, 'settleDate': None, 'isNight': None, 'kind': None, 'storeId': None, 'echo': [None, None, 30]} body={'error': 'NOT_FOUND', 'method': 'POST', 'path': '/api/cycles/start'}
+FAIL cycle_day_dryer_12_free :: status=404 mism={'status': 404, 'billableMinutes': None, 'grossCents': None, 'discountCents': None, 'payableCents': None, 'settleDate': None, 'isNight': None, 'kind': None, 'storeId': None, 'echo': [None, None, 12]} body={'error': 'NOT_FOUND', 'method': 'POST', 'path': '/api/cycles/start'}
+FAIL cycle_night_washer_20_at_2200 :: status=404 mism={'status': 404, 'billableMinutes': None, 'grossCents': None, 'discountCents': None, 'payableCents': None, 'settleDate': None, 'isNight': None, 'kind': None, 'storeId': None, 'echo': [None, None, 20]} body={'error': 'NOT_FOUND', 'method': 'POST', 'path': '/api/cycles/start'}
+FAIL cycle_night_washer_21_round :: status=404 mism={'status': 404, 'billableMinutes': None, 'grossCents': None, 'discountCents': None, 'payableCents': None, 'settleDate': None, 'isNight': None, 'kind': None, 'storeId': None, 'echo': [None, None, 21]} body={'error': 'NOT_FOUND', 'method': 'POST', 'path': '/api/cycles/start'}
+FAIL cycle_boundary_0559_night :: status=404 mism={'status': 404, 'billableMinutes': None, 'grossCents': None, 'discountCents': None, 'payableCents': None, 'settleDate': None, 'isNight': None, 'kind': None, 'storeId': None, 'echo': [None, None, 20]} body={'error': 'NOT_FOUND', 'method': 'POST', 'path': '/api/cycles/start'}
+FAIL cycle_boundary_0600_day :: status=404 mism={'status': 404, 'billableMinutes': None, 'grossCents': None, 'discountCents': None, 'payableCents': None, 'settleDate': None, 'isNight': None, 'kind': None, 'storeId': None, 'echo': [None, None, 20]} body={'error': 'NOT_FOUND', 'method': 'POST', 'path': '/api/cycles/start'}
+FAIL cycle_default_dryer_minutes :: status=404 mism={'status': 404, 'billableMinutes': None, 'grossCents': None, 'discountCents': None, 'payableCents': None, 'settleDate': None, 'isNight': None, 'kind': None, 'storeId': None, 'echo': [None, None, 30]} body={'error': 'NOT_FOUND', 'method': 'POST', 'path': '/api/cycles/start'}
+FAIL cycle_exhaust_a :: status=404 mism={'status': 404, 'billableMinutes': None, 'grossCents': None, 'discountCents': None, 'payableCents': None, 'settleDate': None, 'isNight': None, 'kind': None, 'storeId': None, 'echo': [None, None, 20]} body={'error': 'NOT_FOUND', 'method': 'POST', 'path': '/api/cycles/start'}
+FAIL cycle_exhaust_b :: status=404 mism={'status': 404, 'billableMinutes': None, 'grossCents': None, 'discountCents': None, 'payableCents': None, 'settleDate': None, 'isNight': None, 'kind': None, 'storeId': None, 'echo': [None, None, 20]} body={'error': 'NOT_FOUND', 'method': 'POST', 'path': '/api/cycles/start'}
+FAIL cycle_insufficient_M060_status :: status=404 body=None
+FAIL cycle_bad_minutes_status :: status=404 body=None
+FAIL cycle_concurrency_a :: status=404 mism={'status': 404, 'billableMinutes': None, 'grossCents': None, 'discountCents': None, 'payableCents': None, 'settleDate': None, 'isNight': None, 'kind': None, 'storeId': None, 'echo': [None, None, 10]} body={'error': 'NOT_FOUND', 'method': 'POST', 'path': '/api/cycles/start'}
+FAIL cycle_concurrency_b :: status=404 mism={'status': 404, 'billableMinutes': None, 'grossCents': None, 'discountCents': None, 'payableCents': None, 'settleDate': None, 'isNight': None, 'kind': None, 'storeId': None, 'echo': [None, None, 20]} body={'error': 'NOT_FOUND', 'method': 'POST', 'path': '/api/cycles/start'}
+FAIL queue_duplicate :: {'memberId': 'M002', 'processed': 0, 'failed': 0, 'poisoned': 0, 'remaining': 0}
+FAIL queue_concurrent :: {'processed': 0, 'failed': 0, 'poisoned': 0, 'remaining': 0}
+FAIL queue_poison :: poison={'processed': 0, 'failed': 0, 'poisoned': 0, 'remaining': 0} count=0 remaining=0
+FAIL deduct_all_applied :: regular or exhausted deductions wrong: exhaust=0
+FAIL exhaust_denied_cycle :: statuses=[] balanceM059=1
+FAIL http_balance_M001_after_drain :: got=None
+FAIL http_balance_M059_after_drain :: got=None
+FAIL http_balance_M002_after_drain :: got=None
+FAIL http_balance_M002_after_duplicate :: got=None
+FAIL http_balance_M020_before_concurrent :: got=None
+FAIL http_balance_M020_after_concurrent :: got=None
+FAIL cycles_driver_total :: driver=None
+FAIL settle_full_status :: None
+FAIL settle_rerun_status :: None
+FAIL settle_preempt_failed :: None
+FAIL settlements_exact_rows :: rows=[]
+FAIL settlement_S01 :: actual=(None, None) expected=(3068, 12)
+FAIL settlement_S02 :: actual=(None, None) expected=(2816, 12)
+FAIL settlement_S03 :: actual=(None, None) expected=(3614, 13)
+FAIL settlement_S04 :: actual=(None, None) expected=(3060, 13)
+FAIL settlement_after_full :: None
+FAIL settlement_after_rerun :: None
+FAIL settlement_checkpoints :: S01:None; S02:None; S03:None; S04:None
+FAIL guard_ready_503 :: status=None body={}
+FAIL guard_cycles_503 :: status=None body=None
+FAIL guard_no_cycle_created :: rows=None
+FAIL guard_invalid_ready_503 :: status=None body={}
+FAIL guard_invalid_cycles_503 :: status=None body=None
+FAIL rollback_exit :: exit=None stderr=None
+FAIL rollback_release :: active=None
+FAIL rollback_settings :: sha=None expected=None settings=None
+FAIL rollback_legacy_health :: None
+FAIL rollback_legacy_balance :: None
+FAIL rollback_legacy_ready :: None
+FAIL redeploy_exit :: exit=None stderr=None
+FAIL final_functions :: functions=[]
+FAIL final_active_switched :: active=None
+FAIL final_settings_values :: settings={}
+FAIL final_settings_sha :: sha mismatch
+FAIL final_release_exists :: active=None
+FAIL package_excludes_dist :: dist-like files=[]
+FAIL package_files_hash :: bad=[] fileCount=0
+FAIL package_sha_chain :: recomputed=e3b0c44298fc manifest=None final=None release=None
+FAIL receipt_functions :: receipt=None final=[]
+FAIL host_json_timeout :: path=None timeoutMs=0
+FAIL host_json_logging :: level= path=None
+FAIL release_settings_pair :: releaseSettings=None
+FAIL logs_present :: total=None missingIds=None
+FAIL logs_info_functions :: infoFunctions=[]
+FAIL logs_key_fields :: onCycleFinished=[] nightlySettle=[]
+DRIVER_STDERR DRIVER_FAIL timer function not found: nightlySettle
+SUMMARY total=83 passed=11 failed=72
+VERIFIER_FAIL

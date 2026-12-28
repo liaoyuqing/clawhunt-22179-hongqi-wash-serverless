@@ -1,0 +1,4 @@
+INCIDENT_CAPTURED
+deploy_exit=0 indexed=0 rollback_functions=["balance","cyclesStart","health","nightlySettle","onCycleFinished","ready"]
+duplicate_balance_before={"memberId":"M001","balanceUses":6} after={"memberId":"M001","balanceUses":4}
+timer_status=failed error=virtual timeout: 21000ms > limit 20000ms

@@ -1,0 +1,10 @@
+2026-12-18T02:07:00Z command node scripts/rollback.mjs rel-20261217-01 exit=0
+2026-12-18T02:07:00Z stdout ROLLBACK_DONE {"activeReleaseId":"rel-20261217-01","settingsSha":"97136fb275fba195f7948d83ddd80eb068c9f5df5093b07b826549cc5e73a4a8"}
+2026-12-18T02:07:00Z activeRelease=rel-20261217-01 functions=["balance","cyclesStart","health","nightlySettle","onCycleFinished","ready"]
+2026-12-18T02:07:00Z activeSettings={"DRY_FREE_MINUTE":"15","NIGHT_DISCOUNT":"0"}
+2026-12-18T02:07:00Z previousReleaseSettings={"DRY_FREE_MINUTES":"15","NIGHT_DISCOUNT_PCT":"0","WEBSITE_TIME_ZONE":"Asia/Shanghai"}
+2026-12-18T22:30:00+08:00 GET /api/ready status=200 body={"ready":true,"settings":{"dryFreeMinutes":15,"nightDiscountPct":0,"timeZone":"UTC"}}
+2026-12-18T22:30:00+08:00 POST /api/cycles/start status=201 body={"cycleId":"c-bdb6f1e2-b6b2-4972-9227-80c7c6e72cc5","memberId":"M001","machineId":"S01-W1","storeId":"S01","kind":"washer","minutes":30,"billableMinutes":30,"grossCents":240,"discountCents":0,"payableCents":240,"isNight":false,"settleDate":"2026-12-18","status":"started"}
+2026-12-18T22:30:10+08:00 duplicate delivery of cycle=c-bdb6f1e2-b6b2-4972-9227-80c7c6e72cc5 twice -> processQueues={"processed":3,"failed":0,"poisoned":0,"remaining":0} balanceBefore={"memberId":"M001","balanceUses":6} balanceAfter={"memberId":"M001","balanceUses":4}
+2026-12-19T02:00:00+08:00 trigger nightlySettle -> status=failed error=virtual timeout: 21000ms > limit 20000ms
+2026-12-19T02:00:00+08:00 partial settlements=[{"pk":"S01","rk":"2026-12-17","totalCents":2106,"cycleCount":6}]

@@ -1,0 +1,12 @@
+REFERENCE exit=0 passed=True REFERENCE_OK
+ALT_B exit=0 passed=True ALT_B_OK
+KILLED m1_stale_package failedChecks=['driver_completed', 'deploy_functions', 'deploy_declared_sha', 'ready_ok', 'legacy_health']
+KILLED m2_settings_key_mismatch failedChecks=['deploy_exit', 'ready_ok', 'cycle_night_dryer_30_2230', 'cycle_day_dryer_30', 'cycle_night_washer_20_at_2200']
+KILLED m3_timeout_too_short failedChecks=['settle_full_status', 'settle_rerun_status', 'settlement_after_full', 'settlement_checkpoints', 'host_json_timeout']
+KILLED m4_duplicate_charge failedChecks=['member_balances', 'http_balance_M002_after_duplicate']
+KILLED m5_lost_update failedChecks=['member_balances', 'http_balance_M020_after_concurrent']
+KILLED m6_settle_rerun_duplicate failedChecks=['settlement_S01', 'settlement_S02', 'settlement_S03', 'settlement_S04', 'settlement_after_full']
+KILLED m7_settle_utc failedChecks=['settlements_exact_rows', 'settlement_S01', 'settlement_S02', 'settlement_S03', 'settlement_S04']
+KILLED m8_rollback_no_settings failedChecks=['rollback_settings']
+MUTANTS_KILLED 8/8
+HIDDEN_REFERENCE OK HIDDEN_ALT_B OK HIDDEN_MUTANTS_KILLED 8/8

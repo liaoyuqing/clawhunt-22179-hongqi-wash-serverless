@@ -1,0 +1,14 @@
+{
+  "releaseId": "rel-20261218-01",
+  "indexedFunctions": [],
+  "indexedFunctionCount": 0,
+  "activeReleaseAfterDeploy": "rel-20261218-01",
+  "readyProbe": {
+    "status": 404,
+    "body": {
+      "error": "NOT_FOUND",
+      "method": "GET",
+      "path": "/api/ready"
+    }
+  }
+}

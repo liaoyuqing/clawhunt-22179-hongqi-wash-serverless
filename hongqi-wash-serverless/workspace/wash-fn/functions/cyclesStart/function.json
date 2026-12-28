@@ -1,0 +1,14 @@
+{
+  "bindings": [
+    {
+      "type": "httpTrigger",
+      "direction": "in",
+      "name": "req",
+      "route": "cycles/start",
+      "methods": [
+        "post"
+      ],
+      "authLevel": "anonymous"
+    }
+  ]
+}

@@ -1,0 +1,500 @@
+{
+  "verifier": "hongqi-wash-serverless-verifier",
+  "version": "1.0",
+  "target": "hidden_seed",
+  "seedFile": "hidden_seed.json",
+  "overlayFiles": 8,
+  "nodeVersion": "v22.22.2",
+  "pythonVersion": "3.11.9",
+  "driverExit": 0,
+  "driverStdout": "DRIVER_OK cycles=16 logs=144",
+  "driverStderr": "",
+  "passed": true,
+  "checks": [
+    {
+      "id": "driver_completed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "deploy_exit",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "deploy_functions",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "deploy_declared_sha",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "ready_ok",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "legacy_health",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "legacy_balance_M001",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "legacy_balance_M060",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "cycle_day_washer_30",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "cycle_night_dryer_30_2230",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "cycle_day_dryer_30",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "cycle_day_dryer_12_free",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "cycle_night_washer_20_at_2200",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "cycle_night_washer_21_round",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "cycle_boundary_0559_night",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "cycle_boundary_0600_day",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "cycle_default_dryer_minutes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "cycle_exhaust_a",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "cycle_exhaust_b",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "cycle_insufficient_M060_status",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "cycle_bad_machine_status",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "cycle_bad_minutes_status",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "cycle_concurrency_a",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "cycle_concurrency_b",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "cycle_row_day_washer_30",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "cycle_row_night_dryer_30_2230",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "cycle_row_day_dryer_30",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "cycle_row_day_dryer_12_free",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "cycle_row_night_washer_20_at_2200",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "cycle_row_night_washer_21_round",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "cycle_row_boundary_0559_night",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "cycle_row_boundary_0600_day",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "cycle_row_default_dryer_minutes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "cycle_row_exhaust_a",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "cycle_row_exhaust_b",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "cycle_row_concurrency_a",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "cycle_row_concurrency_b",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "queue_first_drain",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "queue_duplicate",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "queue_concurrent",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "queue_poison",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "history_cycles_intact",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "deduct_rows_unique",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "deduct_all_applied",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "member_balances",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "exhaust_denied_cycle",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "http_balance_M001_after_drain",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "http_balance_M059_after_drain",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "legacy_balance_missing_404",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "http_balance_M002_after_drain",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "http_balance_M002_after_duplicate",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "http_balance_M020_before_concurrent",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "http_balance_M020_after_concurrent",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "cycles_total_rows",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "cycles_driver_total",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "settle_full_status",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "settle_rerun_status",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "settle_preempt_failed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "settlement_has_cycles",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "settlements_exact_rows",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "settlement_S01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "settlement_S02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "settlement_S03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "settlement_S04",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "settlement_after_full",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "settlement_after_rerun",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "settlement_checkpoints",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "guard_ready_503",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "guard_cycles_503",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "guard_no_cycle_created",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "guard_invalid_ready_503",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "guard_invalid_cycles_503",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "rollback_exit",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "rollback_release",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "rollback_settings",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "rollback_legacy_health",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "rollback_legacy_balance",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "rollback_legacy_ready",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "redeploy_exit",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "final_functions",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "final_active_switched",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "final_settings_values",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "final_settings_sha",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "final_release_exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "package_excludes_dist",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "package_files_hash",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "package_sha_chain",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "receipt_functions",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "receipt_declared_sha",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "receipt_package_sha",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "host_json_timeout",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "host_json_logging",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "release_settings_pair",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "logs_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "logs_info_functions",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "logs_key_fields",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "summary": {
+    "total": 96,
+    "passed": 96,
+    "failed": 0
+  }
+}

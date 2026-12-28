@@ -1,0 +1,8 @@
+captured_at=2026-12-29 (Asia/Shanghai)
+node_version=v22.22.2
+python_version=Python 3.11.9
+git_version=git version 2.54.0.windows.1
+os=Microsoft Windows NT 10.0.26300.0
+npm_dependencies=0 (no package-lock, no node_modules needed)
+docker_present_but_not_used=yes
+bash_wrapper_check=n/a: WSL bash 启动失败（挂载错误），bash 不可用
